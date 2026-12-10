@@ -9,7 +9,7 @@ __pycache__/
 venv/
 
 # Data (VERY IMPORTANT — don’t upload dataset)
-data/
+/data/
 
 # Artifacts (models, metrics)
 artifacts/
