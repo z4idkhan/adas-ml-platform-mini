@@ -4,8 +4,8 @@ This project is a FastAPI-based backend that processes vehicle telemetry data an
 
 It exposes REST APIs for real-time inference and is tested using Swagger UI.
 
-Example:
-Input: telemetry data (speed, braking, steering)
+Example: <br>
+Input: telemetry data (speed, braking, steering)<br>
 Output: risk score (low / medium / high)
 <br>
 
